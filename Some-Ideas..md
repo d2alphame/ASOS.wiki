@@ -32,6 +32,6 @@ set x, #100
 
 Use `get` to get the base or current offset of memory slice
 ```
-get x:base               ; Gets the base of x
-get x:offset             ; Gets current offset in x
+let b = get x:base               ; Gets the base of x
+let o = get x:offset             ; Gets current offset in x
 ```
